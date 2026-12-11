@@ -109,8 +109,6 @@ The **Gas_System** menu in menuconfig contains the MQ-2 warm-up time, LCD config
 
 ## 4. Project images
 
-The images are stored in the repository's `images` folder:
-
 ### Web interface
 
 <img width="480" height="399" alt="Web" src="https://github.com/user-attachments/assets/c6cbab32-1202-4152-8819-d3242e184649" />
